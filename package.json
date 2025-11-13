@@ -1,0 +1,15 @@
+{
+  "name": "tv-control-system",
+  "version": "1.0.0",
+  "description": "Sistem TV-Control local cu mesaje popup și redare video sincronizată",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Bogdan Malotea",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "ws": "^8.13.0"
+  }
+}

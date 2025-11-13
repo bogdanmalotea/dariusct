@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <title>TV Display</title>
+  <style>
+    body { margin: 0; background: black; overflow: hidden; }
+    video { width: 100vw; height: 100vh; object-fit: cover; }
+    #popup {
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -50%);
+      background: rgba(0, 0, 0, 0.9);
+      color: white;
+      font-size: 3em;
+      padding: 30px 60px;
+      border-radius: 20px;
+      display: none;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <video id="video-player" autoplay muted playsinline></video>
+  <div id="popup"><span id="popup-text"></span></div>
+  <script src="/tv.js"></script>
+</body>
+</html>
